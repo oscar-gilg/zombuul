@@ -51,6 +51,11 @@ If results look wrong (counts off, magnitudes implausible, refusal rates that su
 
 Path: `experiments/<name>/<name>_report.md`. Plots go in `experiments/<name>/assets/` and are referenced with relative paths: `![desc](assets/plot_<mmddyy>_<short_desc>.png)`.
 
+**Personal style.** If `$MY_STYLE_GUIDE` names an existing file, read it.
+Otherwise, if `$HOME/Dev/my_style.md` exists, read that. Apply it as a style
+overlay while writing the report; the spec, recorded facts, and this skill's
+report requirements take precedence. Do not fail when neither file exists.
+
 **Report style.** Scannable — someone should grasp the full arc in 30 seconds. Headlines over prose, tables over text, dead ends in one line each. Include plots at key checkpoints. Include enough detail to reproduce (parameters, prompts, configs) but stay concise. Favor results (numbers, tables, plots) over interpretive prose — keep interpretation to short inline remarks or a few bullets, not dedicated sections. The reviewer subagent (next step) will catch clarity issues — focus on content first.
 
 **Plotting.** Delegate plot creation to subagents (Agent tool, subagent_type="general-purpose", model="opus"). Describe what to plot, where the data is, and where to save it. The subagent writes the script (under `scripts/<name>/`) and runs it. Keeps plotting code out of your context.

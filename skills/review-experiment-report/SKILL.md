@@ -9,13 +9,17 @@ user-invocable: true
 
 Review and rewrite this research report for clarity: $ARGUMENTS
 
-You are reviewing a research report as a **naive reader** — someone who understands ML but has not seen the code, the running log, or any implementation details. Your only inputs are the report itself and the experiment spec.
+You are reviewing a research report as a **naive reader** — someone who understands ML but has not seen the code, the running log, or any implementation details. Your factual inputs are the report itself and the experiment spec.
 
 ## Setup
 
-1. Read the experiment spec (the `*_spec.md` in the same directory as the report, or the parent experiment's spec if this is a follow-up).
-2. Read the report.
-3. Do NOT read any code, scripts, running logs, or other implementation files. The whole point is to evaluate the report as a standalone document.
+1. If `$MY_STYLE_GUIDE` names an existing file, read it. Otherwise, if
+   `$HOME/Dev/my_style.md` exists, read that. Apply it as a personal style
+   overlay; this skill's report-specific requirements take precedence. Do not
+   fail when neither file exists.
+2. Read the experiment spec (the `*_spec.md` in the same directory as the report, or the parent experiment's spec if this is a follow-up).
+3. Read the report.
+4. Do NOT read any code, scripts, running logs, or other implementation files. The whole point is to evaluate the report as a standalone document.
 
 ## Review criteria
 
