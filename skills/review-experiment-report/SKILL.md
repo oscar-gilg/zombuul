@@ -15,7 +15,8 @@ You are reviewing a research report as a **naive reader** — someone who unders
 
 1. Read the experiment spec (the `*_spec.md` in the same directory as the report, or the parent experiment's spec if this is a follow-up).
 2. Read the report.
-3. Do NOT read any code, scripts, running logs, or other implementation files. The whole point is to evaluate the report as a standalone document.
+3. Read the user's writing-style guide if they have one, and follow it when rewriting. Check, in order: a style guide named in CLAUDE.md (user or project), then `~/Dev/my_style.md`. The criteria below govern structure and framing; the style guide governs voice, sentence-level phrasing, and prose conventions. Where they overlap, both point the same way; where the style guide is more specific, follow it.
+4. Do NOT read any code, scripts, running logs, or other implementation files. The whole point is to evaluate the report as a standalone document.
 
 ## Review criteria
 
@@ -82,11 +83,11 @@ If a number is presented without a comparison point (baseline, chance level, cei
 
 ## Process
 
-1. Read the spec, then the report.
+1. Read the spec, then the report, then the writing-style guide (Setup step 3).
 2. Check for related reports in sibling or parent experiment directories. If found, read their plots to establish the visual style to match (criterion 7).
 3. For each plot referenced in the report, read the image file and evaluate it against criteria 4-5 and 7 above. Plots are the most common source of confusion — axis labels, legends, and color choices that made sense during analysis often don't survive first contact with a reader.
 4. Flag any tables that should be plots (criterion 6). When replacing a table with a plot, preserve all the data — the plot should convey strictly more than the table did.
 5. Make a list of all issues found (grouped by criterion above).
-6. Rewrite the report in place, fixing all text issues. Preserve all factual content — you're editing for clarity, not changing results.
+6. Rewrite the report in place, fixing all text issues and applying the style guide. Preserve all factual content — you're editing for clarity, not changing results.
 7. For plots that need fixing (bad labels, inconsistent colors, missing context) or tables that should become plots, write and run a replacement plotting script. For missing diagrams (criterion 5), create them.
 8. After rewriting, briefly summarize what you changed.
